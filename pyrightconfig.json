@@ -1,0 +1,6 @@
+{
+  "extraPaths": ["chatbot5/backend"],
+  "reportMissingImports": "warning",
+  "reportMissingModuleSource": "none",
+  "reportUndefinedVariable": "warning"
+}

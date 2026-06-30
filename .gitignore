@@ -1,0 +1,39 @@
+# ── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+
+# ── Base de datos SQLite ─────────────────────────────
+# Se regenera automáticamente en cada arranque (datos de prueba + cliente demo).
+*.db
+chatbot_isp.db
+
+# ── Variables de entorno ─────────────────────────────
+.env
+chatbot5/.env
+
+# ── Logs ─────────────────────────────────────────────
+*.log
+flask.err.log
+flask.out.log
+
+# ── Entornos virtuales ───────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Herramientas / Agentes ───────────────────────────
+.agents/
+.pyright/
+
+# ── IDE / Sistema operativo ──────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Archivos temporales / basura ─────────────────────
+*.tmp
+*.bak
